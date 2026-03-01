@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Versão Beta"
+git branch -M main
+git remote add origin https://github.com/SEUUSUARIO/finsmart-ai.git
+git push -u origin main
